@@ -1,0 +1,29 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# Data and large artifacts
+data/
+vector_db/
+index.faiss
+*.db
+*.sqlite
+*.pdf
+
+# Node
+node_modules/
