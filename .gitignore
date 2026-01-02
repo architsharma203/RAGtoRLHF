@@ -24,6 +24,7 @@ index.faiss
 *.db
 *.sqlite
 *.pdf
+feedback_store.json
 
 # Node
 node_modules/
